@@ -13,12 +13,12 @@ AI-driven solutions for education, health, and community well-being that augment
 
 **Articles:**  
 
-1. [Evaluating Perceived Information Quality of Healthcare Videos on YouTube – An AI-Based Recommendation Engine](#placeholder-link)  
-2. [An AI-Generated Caregiver’s Guide to Helping Elderly Hoarders](#placeholder-link)  
-3. [Finding Balance Within: How Sahaja Yoga Can Support Those Living with Bipolar Disorder](#placeholder-link)  
+1. [Evaluating Perceived Information Quality of Healthcare Videos on YouTube – An AI-Based Recommendation Engine](https://www.researchgate.net/publication/394883142_Evaluating_Perceived_Information_Quality_of_Healthcare_Videos_on_Youtube-An_AI_based_Recommendation_engine)  
+2. [An AI-Generated Caregiver’s Guide to Helping Elderly Hoarders](https://www.researchgate.net/publication/395992501_An_AI_generated_Caregiver's_Guide_to_Helping_Elderly_Hoarders)  
+3. [Finding Balance Within: How Sahaja Yoga Can Support Those Living with Bipolar Disorder](https://www.researchgate.net/publication/396008058_Finding_Balance_Within_How_Sahaja_Yoga_Can_Support_Those_Living_with_Bipolar_Disorder)  
 4. [Digital Vaccines for ADHD: An AI Persona for Philosophical Health](https://www.researchgate.net/publication/394967435_Digital_Vaccines_for_ADHD_An_AI_Persona_for_philosophical_health)  
-5. [AI-based Cooking Assistant cum Spice Dispenser for College Students](#placeholder-link)  
-6. [From Individual Burnout to Collective Purpose: A Behavioral Operational Research Model for Student-Centric Digital Platforms](#placeholder-link)  
+5. [AI-based Cooking Assistant cum Spice Dispenser for College Students](https://www.researchgate.net/publication/393680826_AI_based_cooking_assistant_cum_spice_dispenser_for_college_students)  
+6. [From Individual Burnout to Collective Purpose: A Behavioral Operational Research Model for Student-Centric Digital Platforms](https://www.researchgate.net/publication/395420206_From_Individual_Burnout_to_Collective_Purpose_A_Behavioral_Operational_Research_Model_for_Student-Centric_Digital_Platforms)  
 
 ---
 
