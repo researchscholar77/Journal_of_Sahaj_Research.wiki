@@ -16,7 +16,7 @@ AI-driven solutions for education, health, and community well-being that augment
 1. [Evaluating Perceived Information Quality of Healthcare Videos on YouTube – An AI-Based Recommendation Engine](#placeholder-link)  
 2. [An AI-Generated Caregiver’s Guide to Helping Elderly Hoarders](#placeholder-link)  
 3. [Finding Balance Within: How Sahaja Yoga Can Support Those Living with Bipolar Disorder](#placeholder-link)  
-4. [Digital Vaccines for ADHD: An AI Persona for Philosophical Health](#placeholder-link)  
+4. [Digital Vaccines for ADHD: An AI Persona for Philosophical Health](https://www.researchgate.net/publication/394967435_Digital_Vaccines_for_ADHD_An_AI_Persona_for_philosophical_health)  
 5. [AI-based Cooking Assistant cum Spice Dispenser for College Students](#placeholder-link)  
 6. [From Individual Burnout to Collective Purpose: A Behavioral Operational Research Model for Student-Centric Digital Platforms](#placeholder-link)  
 
