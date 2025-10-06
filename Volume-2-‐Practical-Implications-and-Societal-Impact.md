@@ -1,4 +1,4 @@
-# Journal of Sahaj Researcg  
+# Journal of Sahaj Research
 **Volume 2 (2025): Practical Applications and Societal Impact**
 
 > **Editorial focus:**  
