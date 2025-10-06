@@ -29,10 +29,10 @@ Exploring systemic change, cultural preservation, and policy frameworks where AI
 
 **Articles:**  
 
-1. [Railway-Based Indigenous Commerce & Cultural Decolonization: A Policy Framework for Bharat](#placeholder-link)  
-2. [Establishing a Defense Innovation Layer: A Strategic Framework for DRDO’s Creative Research Ecosystem](#placeholder-link)  
-3. [Ganga & Yamuna Action Plan 2.0: River-Safe Housing](#placeholder-link)  
-4. [Circular Economy Business Models for Resilient Living: Spongy Roads, Floating Homes, Flexible Housing, and Sponge Cities](#placeholder-link)  
-5. [AI-Driven Platform Cooperativism: Scaling Skills into Impact & Revenue](#placeholder-link)  
-6. [Policy Paper: AI-Supported Digital Producer Cooperatives for Women](#placeholder-link)  
+1. [Railway-Based Indigenous Commerce & Cultural Decolonization: A Policy Framework for Bharat](https://www.researchgate.net/publication/396181382_Railway-Based_Indigenous_Commerce_Cultural_Decolonization_A_Policy_Framework_for_Bharat?_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6InByb2ZpbGUiLCJwYWdlIjoicHJvZmlsZSJ9fQ)  
+2. [Establishing a Defense Innovation Layer: A Strategic Framework for DRDO’s Creative Research Ecosystem](researchgate.net/publication/396190012_Establishing_a_Defense_Innovation_Layer_A_Strategic_Framework_for_DRDO's_Creative_Research_Ecosystem?_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6InByb2ZpbGUiLCJwYWdlIjoicHJvZmlsZSJ9fQ)  
+3. [Ganga & Yamuna Action Plan 2.0: River-Safe Housing](https://www.researchgate.net/publication/395572550_Ganga_Yamuna_Action_Plan_20---------River-Safe_Housing?_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6InByb2ZpbGUiLCJwYWdlIjoicHJvZmlsZSJ9fQ)  
+4. [Circular Economy Business Models for Resilient Living: Spongy Roads, Floating Homes, Flexible Housing, and Sponge Cities](https://www.researchgate.net/publication/395531791_Circular_Economy_Business_Models_for_Resilient_Living_Spongy_Roads_Floating_Homes_Flexible_Housing_and_Sponge_Cities)  
+5. [AI-Driven Platform Cooperativism: Scaling Skills into Impact & Revenue](https://www.researchgate.net/publication/393511243_AI-Driven_Plaftform_cooperativism_Scaling_Skills_into_Impact_Revenue?_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6InByb2ZpbGUiLCJwYWdlIjoicHJvZmlsZSJ9fQ)  
+6. [Policy Paper: AI-Supported Digital Producer Cooperatives for Women](researchgate.net/publication/395016371_Policy_Paper_AI-Supported_Digital_Producer_Cooperatives_for_Women?_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6InByb2ZpbGUiLCJwYWdlIjoicHJvZmlsZSJ9fQ)  
 
